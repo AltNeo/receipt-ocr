@@ -1,0 +1,219 @@
+[
+  {
+    "source_files": [
+      "receipt_01.png",
+      "receipt_06.png"
+    ],
+    "vendor": "Harbor Hardware Supply",
+    "receipt_number": "HH-20418",
+    "date": "2026-03-14",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Claw Hammer 16oz",
+        "quantity": "2",
+        "unit": null,
+        "unit_price": "18.50",
+        "line_total": "37.00"
+      },
+      {
+        "description": "Wood Screws Box",
+        "quantity": "5",
+        "unit": null,
+        "unit_price": "7.25",
+        "line_total": "36.25"
+      },
+      {
+        "description": "Measuring Tape 25ft",
+        "quantity": "3",
+        "unit": null,
+        "unit_price": "12.99",
+        "line_total": "38.97"
+      }
+    ],
+    "subtotal": "112.22",
+    "tax": "8.98",
+    "total": "121.20",
+    "needs_review": false
+  },
+  {
+    "source_files": [
+      "receipt_02.png"
+    ],
+    "vendor": "Shree Balaji Traders",
+    "receipt_number": "SBT/1187",
+    "date": "2026-04-05",
+    "currency": "INR",
+    "items": [
+      {
+        "description": "Cement Bag 50kg",
+        "quantity": "120",
+        "unit": null,
+        "unit_price": "385.00",
+        "line_total": "46200.00"
+      },
+      {
+        "description": "TMT Steel Bar 12mm",
+        "quantity": "85",
+        "unit": null,
+        "unit_price": "742.50",
+        "line_total": "63112.50"
+      },
+      {
+        "description": "River Sand Load",
+        "quantity": "4",
+        "unit": null,
+        "unit_price": "2150.00",
+        "line_total": "8600.00"
+      }
+    ],
+    "subtotal": "117912.50",
+    "tax": "21224.25",
+    "total": "139136.75",
+    "needs_review": false
+  },
+  {
+    "source_files": [
+      "receipt_03.png"
+    ],
+    "vendor": "Nordwerk Baumarkt",
+    "receipt_number": "NW-77310",
+    "date": "2026-04-21",
+    "currency": "EUR",
+    "items": [
+      {
+        "description": "Oak Shelf Board",
+        "quantity": "12",
+        "unit": null,
+        "unit_price": "34.90",
+        "line_total": "418.80"
+      },
+      {
+        "description": "Steel Wall Bracket",
+        "quantity": "24",
+        "unit": null,
+        "unit_price": "6.75",
+        "line_total": "162.00"
+      },
+      {
+        "description": "Folding Workbench",
+        "quantity": "2",
+        "unit": null,
+        "unit_price": "649.00",
+        "line_total": "1298.00"
+      }
+    ],
+    "subtotal": "1878.80",
+    "tax": "356.97",
+    "total": "2235.77",
+    "needs_review": false
+  },
+  {
+    "source_files": [
+      "receipt_04.png"
+    ],
+    "vendor": "Corner Paint Shop",
+    "receipt_number": "004592",
+    "date": "2026-05-02",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Paint Roller",
+        "quantity": "4",
+        "unit": null,
+        "unit_price": "6.49",
+        "line_total": "25.96"
+      },
+      {
+        "description": "Masking Tape",
+        "quantity": "6",
+        "unit": null,
+        "unit_price": "3.25",
+        "line_total": "19.50"
+      },
+      {
+        "description": "Drop Cloth",
+        "quantity": "2",
+        "unit": null,
+        "unit_price": "11.00",
+        "line_total": "22.00"
+      }
+    ],
+    "subtotal": null,
+    "tax": null,
+    "total": "67.46",
+    "needs_review": false
+  },
+  {
+    "source_files": [
+      "receipt_05.png"
+    ],
+    "vendor": "Whitfield Plumbing Merchants",
+    "receipt_number": "WPM-3306",
+    "date": "2026-05-19",
+    "currency": "GBP",
+    "items": [
+      {
+        "description": "Copper Pipe 15mm",
+        "quantity": "10",
+        "unit": null,
+        "unit_price": "8.40",
+        "line_total": "84.00"
+      },
+      {
+        "description": "Brass Elbow Joint",
+        "quantity": "20",
+        "unit": null,
+        "unit_price": "1.15",
+        "line_total": "23.00"
+      },
+      {
+        "description": "Pipe Cutter",
+        "quantity": "1",
+        "unit": null,
+        "unit_price": "16.75",
+        "line_total": "16.75"
+      }
+    ],
+    "subtotal": "123.75",
+    "tax": "24.75",
+    "total": "158.50",
+    "needs_review": true
+  },
+  {
+    "source_files": [
+      "receipt_07.png"
+    ],
+    "vendor": "Voltline Electric Co",
+    "receipt_number": "VE-9054",
+    "date": "2026-06-08",
+    "currency": "USD",
+    "items": [
+      {
+        "description": "Twin Core Cable Outdoor Rated",
+        "quantity": "12.5",
+        "unit": "m",
+        "unit_price": "3.20",
+        "line_total": "40.00"
+      },
+      {
+        "description": "Bare Copper Wire",
+        "quantity": "2.5",
+        "unit": "kg",
+        "unit_price": "14.60",
+        "line_total": "36.50"
+      },
+      {
+        "description": "Junction Box Weatherproof",
+        "quantity": "8",
+        "unit": "pcs",
+        "unit_price": "4.75",
+        "line_total": "38.00"
+      }
+    ],
+    "subtotal": "114.50",
+    "tax": "6.87",
+    "total": "121.37",
+    "needs_review": false
+  }
+]

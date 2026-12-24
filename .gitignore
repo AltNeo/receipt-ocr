@@ -1,0 +1,7 @@
+# Shared separately, for the final check
+hidden_tests/
+
+*.db
+__pycache__/
+.pytest_cache/
+.venv/

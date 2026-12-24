@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./receipts/**)",
+      "Read(./hidden_tests/**)",
+      "Read(./tests/expected.json)",
+      "Edit(./tests/test_receipts.py)",
+      "Edit(./tests/expected.json)",
+      "Edit(./hidden_tests/**)",
+      "Edit(./receipt_checks.py)",
+      "Edit(./conftest.py)"
+    ]
+  }
+}
